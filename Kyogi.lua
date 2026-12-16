@@ -580,6 +580,7 @@ local function SpawnKyogi(sightValue)
 end
 
 local function CreateSettingsGui()
+	--[[
 	local screenGui = Instance.new("ScreenGui")
 	screenGui.Name = "KyogiSettings"
 	screenGui.ResetOnSpawn = false
@@ -643,6 +644,9 @@ local function CreateSettingsGui()
 			screenGui:Destroy()
 		end
 	end)
+	]]
+
+	SpawnKyogi(100)
 end
 
 player.CharacterAdded:Connect(function(newChar)
